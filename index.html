@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kristine | Teacher & Creative Content Developer</title>
+    <meta name="description"
+        content="Portfolio of Kristine, a Licensed Professional Teacher and Creative Content Developer specializing in visual learning tools and comprehensive activity books.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Key Styles -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons (using CDN for demo) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Kristine<span class="dot">.</span></a>
+            <button class="mobile-menu-btn" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#contact" class="btn btn-sm">Let's Talk</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="eyebrow">Visual Learning Expert</span>
+                <h1>Where Creativity Meets <span class="accent-text">Education</span>.</h1>
+                <p class="hero-sub">Engaging lessons & custom learning resources designed to make learning stick.</p>
+                <div class="hero-btns">
+                    <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                    <a href="#contact" class="btn btn-outline">Book a Session</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/uploaded_image_1768842900415.png" alt="Kristine in her creative studio"
+                    class="hero-img">
+            </div>
+        </div>
+        <div class="hero-shape">
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ffffff" fill-opacity="1"
+                    d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+                </path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="assets/uploaded_image_1768842900415.png" alt="Kristine Professional Portrait"
+                    class="profile-img">
+                <div class="credential-badge">
+                    <i class="fas fa-certificate"></i>
+                    <span>LPT Licensed</span>
+                </div>
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">More Than Just a Teacher</h2>
+                <p>Hello! I'm Kristine. I bridge the gap between abstract concepts and clear understanding using the
+                    power of art.</p>
+                <p>As a <strong>Licensed Professional Teacher</strong> and <strong>Creative Content Developer</strong>,
+                    I don't just teach lessons; I design the visual tools that make them effective. My mission is to
+                    empower students and fellow educators with high-quality, art-integrated resources.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Years Exp.</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Resources Created</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Selected Work</h2>
+                <p>Explore my library of educational materials and illustrations.</p>
+            </div>
+
+            <div class="filter-btns">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="preschool">Preschool</button>
+                <button class="filter-btn" data-filter="elementary">Elementary</button>
+                <button class="filter-btn" data-filter="esl">ESL Resources</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Item 1 -->
+                <div class="portfolio-item" data-category="preschool">
+                    <div class="portfolio-thumb">
+                        <img src="assets/portfolio_shapes_book_1768841207868.png" alt="Fun With Shapes Activity Book">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Fun With Shapes</h3>
+                        <p>Interactive workbook for early learners.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="portfolio-item" data-category="elementary">
+                    <div class="portfolio-thumb">
+                        <img src="assets/portfolio_science_guide_1768841229103.png"
+                            alt="Our Wondrous Universe Science Workbook">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Creative Science</h3>
+                        <p>Visual guide to basic biology.</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="portfolio-item" data-category="esl">
+                    <div class="portfolio-thumb">
+                        <img src="assets/portfolio_esl_flashcards_mockup_1768841250512.png"
+                            alt="Visual Vocabulary Flashcards">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Visual Vocabulary</h3>
+                        <p>Flashcards for English learners.</p>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="portfolio-item" data-category="preschool">
+                    <div class="portfolio-thumb">
+                        <img src="assets/kristine_coloring_zoo_v2_1768842552429.png" alt="The Coloring Zoo Book">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>The Coloring Zoo</h3>
+                        <p>Animal recognition and art skills.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">How I Can Help</h2>
+                <p>Tailored services for students, parents, and schools.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3>ESL Coaching</h3>
+                    <p>Immersive English language sessions designed to build confidence and fluency through conversation
+                        and visual aids.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>Personalized Tutoring</h3>
+                    <p>One-on-one sessions tailored to your child's unique learning style, focusing on art-integrated
+                        education.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Educational Consulting</h3>
+                    <p>Curriculum design and custom resource creation for schools and homeschooling parents.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Teaser -->
+    <section id="shop" class="section shop-section">
+        <div class="container text-center">
+            <h2 class="section-title">Resource Shop</h2>
+            <p>Download premium activity books and lesson plans instantly.</p>
+
+            <div class="shop-preview">
+                <!-- Product 1 -->
+                <div class="shop-item">
+                    <div class="shop-thumb">
+                        <img src="assets/shop_math_pack_preview_1768841270104.png"
+                            alt="Kindergarten Math Activity Pack">
+                    </div>
+                    <h4>Kindergarten Math Pack</h4>
+                    <p class="price">$12.00</p>
+                    <button class="btn btn-sm btn-outline">Add to Cart</button>
+                </div>
+                <!-- Product 2 -->
+                <div class="shop-item">
+                    <div class="shop-thumb">
+                        <img src="assets/esl_starter_kit_cover_v2_1768842955652.png" alt="ESL Starter Kit">
+                    </div>
+                    <h4>ESL Starter Kit</h4>
+                    <p class="price">$15.00</p>
+                    <button class="btn btn-sm btn-outline">Add to Cart</button>
+                </div>
+                <!-- Product 3 -->
+                <div class="shop-item">
+                    <div class="shop-thumb">
+                        <img src="assets/art_logic_bundle_cover_v2_1768842976367.png" alt="Art & Logic Bundle">
+                    </div>
+                    <h4>Art & Logic Bundle</h4>
+                    <p class="price">$20.00</p>
+                    <button class="btn btn-sm btn-outline">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="freebie-box">
+                <h3>🎁 Free Resource of the Month</h3>
+                <p>Join my newsletter and get the "Creative writing prompts" PDF for free!</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit" class="btn btn-primary">Get Freebie</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>Kristine<span class="dot">.</span></h3>
+                <p>Empowering learners through art and creativity.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p><i class="fas fa-envelope"></i> hello@kristine-edu.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Metro Manila, Philippines</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Kristine Education. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
